@@ -1,26 +1,82 @@
 @import "tailwindcss";
 
+/*
+ * Theme tokens. Defaults below; the published theme from Admin OS overrides
+ * them via a validated <style> block injected in the root layouts.
+ */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --shiva-background: #080d16;
+  --shiva-background-secondary: #101827;
+  --shiva-surface: #172338;
+  --shiva-primary: #00d5e9;
+  --shiva-secondary: #8b5cf6;
+  --shiva-success: #22c55e;
+  --shiva-warning: #f59e0b;
+  --shiva-danger: #ef4444;
+  --shiva-text: #f1f7ff;
+  --shiva-text-muted: #9cafc4;
+  --shiva-border: #22324a;
+  --shiva-radius: 10px;
+  --shiva-motion-scale: 1;
+
+  --font-latin: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-arabic: "IBM Plex Sans Arabic", "Noto Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --font-code: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg: var(--shiva-background);
+  --color-bg-2: var(--shiva-background-secondary);
+  --color-surface: var(--shiva-surface);
+  --color-primary: var(--shiva-primary);
+  --color-secondary: var(--shiva-secondary);
+  --color-success: var(--shiva-success);
+  --color-warning: var(--shiva-warning);
+  --color-danger: var(--shiva-danger);
+  --color-fg: var(--shiva-text);
+  --color-muted: var(--shiva-text-muted);
+  --color-line: var(--shiva-border);
+  --radius-shiva: var(--shiva-radius);
+  --font-sans: var(--font-latin);
+  --font-mono: var(--font-code);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+html { color-scheme: dark; }
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--shiva-background);
+  color: var(--shiva-text);
+  font-family: var(--font-latin);
+  -webkit-font-smoothing: antialiased;
+}
+html[lang="ar"] body { font-family: var(--font-arabic); }
+
+/* Technical content always renders LTR, even inside Arabic pages. */
+code, pre, kbd, samp, .ltr-island { direction: ltr; unicode-bidi: isolate; font-family: var(--font-code); }
+
+.grid-bg {
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--shiva-border) 45%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--shiva-border) 45%, transparent) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+}
+
+.glow-primary { box-shadow: 0 0 0 1px color-mix(in srgb, var(--shiva-primary) 35%, transparent), 0 0 32px -8px color-mix(in srgb, var(--shiva-primary) 55%, transparent); }
+
+.glass {
+  background: color-mix(in srgb, var(--shiva-surface) 72%, transparent);
+  backdrop-filter: blur(12px);
+  border: 1px solid color-mix(in srgb, var(--shiva-border) 80%, transparent);
+}
+
+.reveal { animation: reveal calc(600ms * var(--shiva-motion-scale)) cubic-bezier(.2,.7,.2,1) both; }
+@keyframes reveal { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+
+.caret::after { content: "▍"; margin-inline-start: 2px; animation: blink 1.1s steps(1) infinite; color: var(--shiva-primary); }
+@keyframes blink { 50% { opacity: 0; } }
+
+:focus-visible { outline: 2px solid var(--shiva-primary); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }

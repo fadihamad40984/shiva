@@ -1,0 +1,46 @@
+{
+  "common": {
+    "skipToContent": "Skip to content",
+    "language": "Language",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "mainNav": "Main navigation",
+    "setupTitle": "Setup required",
+    "setupBody": "This site is not connected to its database yet. Configure Supabase as described in the README, then reload.",
+    "comingSoon": "This section is being built and will be available soon.",
+    "empty": "Nothing published here yet.",
+    "readMore": "Read more",
+    "viewAll": "View all",
+    "minRead": "{minutes} min read",
+    "version": "v{version}"
+  },
+  "home": {
+    "statTools": "Published tools",
+    "statResearch": "Research articles",
+    "statProjects": "Completed projects",
+    "statDownloads": "Recorded downloads",
+    "statWriteups": "Published writeups",
+    "statsNote": "Counts are computed live from published content.",
+    "interests": "Technical interests",
+    "education": "Education",
+    "downloadCv": "Download CV"
+  },
+  "terminal": {
+    "label": "Interactive SH!VA terminal",
+    "inputLabel": "Terminal command",
+    "welcome": "Welcome to SH!VA. Type 'help' to list commands.",
+    "help": "Available: help, whoami, about, tools, research, projects, contact, clear",
+    "unknown": "Command not found: {cmd}. Type 'help'.",
+    "navigating": "Opening {path}…"
+  },
+  "footer": {
+    "quickLinks": "Quick links",
+    "legal": "Legal",
+    "social": "Connect"
+  },
+  "errors": {
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "The page you are looking for does not exist or is not published.",
+    "backHome": "Back to home"
+  }
+}

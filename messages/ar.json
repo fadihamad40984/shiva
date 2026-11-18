@@ -1,0 +1,46 @@
+{
+  "common": {
+    "skipToContent": "انتقل إلى المحتوى",
+    "language": "اللغة",
+    "menu": "القائمة",
+    "closeMenu": "إغلاق القائمة",
+    "mainNav": "التنقل الرئيسي",
+    "setupTitle": "الإعداد مطلوب",
+    "setupBody": "الموقع غير متصل بقاعدة البيانات بعد. قم بإعداد Supabase كما هو موضح في ملف README ثم أعد التحميل.",
+    "comingSoon": "هذا القسم قيد الإنشاء وسيكون متاحًا قريبًا.",
+    "empty": "لا يوجد محتوى منشور هنا بعد.",
+    "readMore": "اقرأ المزيد",
+    "viewAll": "عرض الكل",
+    "minRead": "{minutes} دقائق قراءة",
+    "version": "الإصدار {version}"
+  },
+  "home": {
+    "statTools": "أدوات منشورة",
+    "statResearch": "مقالات بحثية",
+    "statProjects": "مشاريع مكتملة",
+    "statDownloads": "تنزيلات مسجّلة",
+    "statWriteups": "شروحات منشورة",
+    "statsNote": "تُحسب الأرقام مباشرة من المحتوى المنشور.",
+    "interests": "الاهتمامات التقنية",
+    "education": "التعليم",
+    "downloadCv": "تنزيل السيرة الذاتية"
+  },
+  "terminal": {
+    "label": "طرفية SH!VA التفاعلية",
+    "inputLabel": "أمر الطرفية",
+    "welcome": "مرحبًا بك في SH!VA. اكتب 'help' لعرض الأوامر.",
+    "help": "الأوامر المتاحة: help, whoami, about, tools, research, projects, contact, clear",
+    "unknown": "الأمر غير موجود: {cmd}. اكتب 'help'.",
+    "navigating": "جارٍ فتح {path}…"
+  },
+  "footer": {
+    "quickLinks": "روابط سريعة",
+    "legal": "قانوني",
+    "social": "تواصل"
+  },
+  "errors": {
+    "notFoundTitle": "الصفحة غير موجودة",
+    "notFoundBody": "الصفحة التي تبحث عنها غير موجودة أو غير منشورة.",
+    "backHome": "العودة إلى الرئيسية"
+  }
+}
